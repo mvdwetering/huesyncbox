@@ -29,6 +29,8 @@ This integration allows you to control and automate your Philips Hue Play Sync d
 - Philips Hue Play HDMI sync box 4K (single HDMI input)
 - Philips Hue Play Screen Sync
 
+> The TV Apps for Samsung and LG don't have an API and are therefore not supported
+
 ## Possible use-cases
 
 - Start light syncing in specific cases (e.g., when a specific app is running, or only after dark)
