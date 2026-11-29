@@ -134,6 +134,7 @@ data:
 
 > Please set up the Philips Hue Play Sync device with the Hue App first and make sure it works before setting up this integration.
 
+<!-- ha-marketplace:exclude-start -->
 ### Downloading
 
 #### Home Assistant Community Store (HACS)
@@ -167,6 +168,7 @@ If the button does not work, or you don't want to use it, follow these steps to 
 - Copy the files from the zip into the `config/custom_components/huesyncbox` directory
 - **Restart Home Assistant**
 
+<!-- ha-marketplace:exclude-end -->
 ### Configuration
 
 The Philips Hue Play Sync device will be discovered automatically in most cases. If not, add it manually via `Settings > Devices and Services` in Home Assistant.
