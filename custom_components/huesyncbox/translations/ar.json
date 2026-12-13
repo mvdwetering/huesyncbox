@@ -1,0 +1,249 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "الجهاز مُعدّ مسبقًا",
+      "reauth_successful": "تمت إعادة ربط Philips Hue Play HDMI Sync Box بنجاح",
+      "reconfigure_successful": "تمت إعادة إعداد Philips Hue Play HDMI Sync Box بنجاح",
+      "connection_failed": "فشل الإعداد"
+    },
+    "error": {
+      "cannot_connect": "تعذّر الاتصال",
+      "invalid_auth": "المصادقة غير صالحة",
+      "unknown": "خطأ غير متوقع"
+    },
+    "step": {
+      "configure": {
+        "title": "أدخل معلومات الجهاز",
+        "description": "يمكن العثور على التفاصيل في تطبيق Hue الرئيسي.\n\nاختر تبويب Sync وتأكد من تحديد Philips Hue Play HDMI Syncbox. بعد ذلك اضغط على القائمة … في الأعلى، ثم اختر Device، ثم NetworkInfo لعنوان IP وDeviceInfo للمعرّف.",
+        "data": {
+          "host": "عنوان IP (مثل 192.168.1.123)",
+          "unique_id": "المعرّف (مثل C42996000000)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "إعادة مصادقة التكامل",
+        "description": "يجب إعادة ربط Philips Hue Play HDMI Sync Box"
+      },
+      "zeroconf_confirm": {
+        "title": "تم العثور على جهاز",
+        "description": "يجب ربط Philips Hue Play HDMI Sync Box. اضغط التالي لبدء عملية الربط."
+      }
+    },
+    "progress": {
+      "wait_for_button": "اضغط مطولًا على الزر في Philips Hue Play HDMI Sync Box لبضع ثوانٍ حتى يومض باللون الأخضر لربطه."
+    }
+  },
+  "entity": {
+    "number": {
+      "brightness": {
+        "name": "السطوع"
+      }
+    },
+    "select": {
+      "hdmi_input": {
+        "name": "مدخل HDMI"
+      },
+      "entertainment_area": {
+        "name": "منطقة الترفيه"
+      },
+      "intensity": {
+        "name": "الشدة",
+        "state": {
+          "subtle": "خفيفة",
+          "moderate": "معتدلة",
+          "high": "عالية",
+          "intense": "قوية"
+        }
+      },
+      "led_indicator_mode": {
+        "name": "مؤشر LED",
+        "state": {
+          "normal": "عادي",
+          "off": "متوقف",
+          "dimmed": "خافت"
+        }
+      },
+      "sync_mode": {
+        "name": "وضع المزامنة",
+        "state": {
+          "video": "فيديو",
+          "music": "موسيقى",
+          "game": "ألعاب"
+        }
+      }
+    },
+    "sensor": {
+      "bridge_unique_id": {
+        "name": "معرّف الجسر"
+      },
+      "ip_address": {
+        "name": "عنوان IP"
+      },
+      "bridge_connection_state": {
+        "name": "اتصال الجسر",
+        "state": {
+          "uninitialized": "غير مهيأ",
+          "disconnected": "غير متصل",
+          "connecting": "جارٍ الاتصال",
+          "unauthorized": "غير مصرّح",
+          "connected": "متصل",
+          "invalidgroup": "مجموعة غير صالحة",
+          "streaming": "يبث",
+          "busy": "مشغول"
+        }
+      },
+      "hdmi1_status": {
+        "name": "حالة HDMI1",
+        "state": {
+          "unplugged": "غير موصول",
+          "plugged": "موصول",
+          "linked": "مرتبط",
+          "unknown": "غير معروف"
+        }
+      },
+      "hdmi2_status": {
+        "name": "حالة HDMI2",
+        "state": {
+          "unplugged": "غير موصول",
+          "plugged": "موصول",
+          "linked": "مرتبط",
+          "unknown": "غير معروف"
+        }
+      },
+      "hdmi3_status": {
+        "name": "حالة HDMI3",
+        "state": {
+          "unplugged": "غير موصول",
+          "plugged": "موصول",
+          "linked": "مرتبط",
+          "unknown": "غير معروف"
+        }
+      },
+      "hdmi4_status": {
+        "name": "حالة HDMI4",
+        "state": {
+          "unplugged": "غير موصول",
+          "plugged": "موصول",
+          "linked": "مرتبط",
+          "unknown": "غير معروف"
+        }
+      },
+      "wifi_strength": {
+        "name": "جودة Wifi",
+        "state": {
+          "not_connected": "غير متصل",
+          "weak": "ضعيفة",
+          "fair": "مقبولة",
+          "good": "جيدة",
+          "excellent": "ممتازة"
+        }
+      },
+      "content_info": {
+        "name": "معلومات المحتوى"
+      }
+    },
+    "switch": {
+      "power": {
+        "name": "التشغيل"
+      },
+      "light_sync": {
+        "name": "مزامنة الإضاءة"
+      },
+      "dolby_vision_compatibility": {
+        "name": "التوافق مع Dolby Vision"
+      }
+    }
+  },
+  "selector": {
+    "modes": {
+      "options": {
+        "video": "فيديو",
+        "music": "موسيقى",
+        "game": "ألعاب"
+      }
+    },
+    "intensities": {
+      "options": {
+        "subtle": "خفيفة",
+        "moderate": "معتدلة",
+        "high": "عالية",
+        "intense": "قوية"
+      }
+    },
+    "inputs": {
+      "options": {
+        "input1": "HDMI 1",
+        "input2": "HDMI 2",
+        "input3": "HDMI 3",
+        "input4": "HDMI 4"
+      }
+    }
+  },
+  "exceptions": {
+    "invalid_device_id": {
+      "message": "معرّف الجهاز {device_id} غير صالح."
+    }
+  },
+  "services": {
+    "set_bridge": {
+      "name": "تعيين الجسر",
+      "description": "تعيين الجسر الذي يستخدمه Philips Hue Play HDMI Syncbox. ضع في اعتبارك أن تغيير الجسر في الصندوق يستغرق بعض الوقت (نحو 15 ثانية على ما يبدو). بعد تغيير الجسر قد تحتاج إلى اختيار `entertainment_area` إذا كانت حالة الاتصال `invalidgroup` بدلًا من `connected`.",
+      "fields": {
+        "device_id": {
+          "name": "معرّف جهاز Syncbox",
+          "description": "معرّف جهاز Philips Hue Play HDMI Syncbox في Home Assistant."
+        },
+        "bridge_id": {
+          "name": "معرّف الجسر",
+          "description": "معرّف الجسر. رمز ست عشري من 16 حرفًا."
+        },
+        "bridge_username": {
+          "name": "اسم المستخدم",
+          "description": "اسم المستخدم (ويُعرف أيضًا بمفتاح التطبيق) الصالح للجسر. رمز طويل من أحرف عشوائية."
+        },
+        "bridge_clientkey": {
+          "name": "مفتاح العميل",
+          "description": "مفتاح العميل المرتبط باسم المستخدم. رمز ست عشري من 32 حرفًا."
+        }
+      }
+    },
+    "set_sync_state": {
+      "name": "تعيين حالة مزامنة الإضاءة",
+      "description": "التحكم في حالة مزامنة الإضاءة الكاملة لـ Philips Hue Play HDMI Syncbox باستدعاء واحد.",
+      "fields": {
+        "device_id": {
+          "name": "معرّف جهاز Syncbox",
+          "description": "معرّف جهاز Philips Hue Play HDMI Syncbox في Home Assistant."
+        },
+        "power": {
+          "name": "التشغيل",
+          "description": "تشغيل الصندوق أو إيقافه."
+        },
+        "sync": {
+          "name": "مزامنة الإضاءة",
+          "description": "تشغيل مزامنة الإضاءة أو إيقافها. تفعيلها يشغّل الصندوق أيضًا."
+        },
+        "brightness": {
+          "name": "السطوع",
+          "description": "قيمة السطوع المراد تعيينها."
+        },
+        "mode": {
+          "name": "الوضع",
+          "description": "الوضع المراد تعيينه. تعيين الوضع يشغّل الصندوق ويبدأ مزامنة الإضاءة أيضًا."
+        },
+        "intensity": {
+          "name": "الشدة",
+          "description": "الشدة المراد تعيينها."
+        },
+        "input": {
+          "name": "المدخل",
+          "description": "المدخل المراد اختياره."
+        },
+        "entertainment_area": {
+          "name": "منطقة الترفيه",
+          "description": "منطقة الترفيه المراد اختيارها. يجب أن يطابق الاسم _تمامًا_"
+        }
+      }
+    }
+  }
+}
