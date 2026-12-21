@@ -137,27 +137,13 @@ data:
 <!-- ha-marketplace:exclude-start -->
 ### Downloading
 
-#### Home Assistant Community Store (HACS)
+#### Home Assistant Marketplace
 
-> HACS is a third-party downloader for Home Assistant to easily install and update custom integrations made by the community. See <https://hacs.xyz/> for more details.
+The Marketplace is built into Home Assistant 2026.11 and later. See the [Home Assistant Marketplace documentation](https://www.home-assistant.io/integrations/marketplace/) for more information.
 
-You can add this repository to HACS on your Home Assistant instance with the button below.
+To install this integration from the Marketplace press the button below or on your Home Assistant, go to`Settings > Marketplace`, search for **Philips Hue Play**, and select **Install**. The Marketplace will take you directly to the integration setup flow.
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=mvdwetering&repository=huesyncbox&category=integration)
-
-If the button does not work, or you don't want to use it, follow these steps to add the integration to HACS manually.
-
-<details>
-<summary>Manual HACS configuration steps</summary>
-
-- Go to your Home Assistant instance
-- Open the HACS page
-- Search for "Philips Hue Sync" in the HACS search bar
-- Click/tap on the integration to open the integration page
-- Press the Download button to download the integration
-- **Restart Home Assistant**
-
-</details>
+[![Open your Home Assistant instance and open this integration inside the Home Assistant Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=mvdwetering&repository=huesyncbox&category=integration)
 
 #### Manual download
 
@@ -173,7 +159,7 @@ If the button does not work, or you don't want to use it, follow these steps to 
 
 The Philips Hue Play HDMI Sync box or Screen sync will be discovered automatically in most cases. If not, add it manually via `Settings > Devices and Services` in Home Assistant.
 
-For manual configuration, provide the following parameters (found in the Hue app's sync device settings):
+For manual configuration, provide the following parameters (found in the Hue app's settings on the Sync tab):
 
 **IP Address**
 : IP address of the device e.g. 192.168.1.123.
@@ -185,4 +171,4 @@ For manual configuration, provide the following parameters (found in the Hue app
 
 This integration follows standard integration removal. No extra steps are required.
 
-Go to "Settings > Devices & Services". Select Philips Hue Play Sync. Click the three dots ⋮ menu and then select Delete.
+Go to `Settings > Devices & Services`. Select `Philips Hue Play HDMI Sync box and Screen sync` integration. Then open the three dots ⋮ menu and then select `Delete`.
