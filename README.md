@@ -20,7 +20,7 @@ Minimum required Home Assistant version is: 2026.11.0
 
 > Please set up the Philips Hue Play HDMI Sync box or Screen sync with the Hue App first and make sure it works before setting up this integration.
 
-This integration allows you to control and automate your Please set up the Philips Hue Play HDMI Sync box or Screen sync from Home Assistant. Use it in automations, dashboards, and scripts to improve your entertainment experience.
+This integration allows you to control and automate your Philips Hue Play HDMI Sync box or Screen sync from Home Assistant. Use it in automations, dashboards, and scripts to improve your entertainment experience.
 
 ## Supported devices
 
@@ -141,7 +141,7 @@ data:
 
 The Marketplace is built into Home Assistant 2026.11 and later. See the [Home Assistant Marketplace documentation](https://www.home-assistant.io/integrations/marketplace/) for more information.
 
-To install this integration from the Marketplace press the button below or on your Home Assistant, go to`Settings > Marketplace`, search for **Philips Hue Play**, and select **Install**. The Marketplace will take you directly to the integration setup flow.
+To install this integration from the Marketplace press the button below or on your Home Assistant, go to `Settings > Marketplace`, search for **Philips Hue Play**, and select **Install**. The Marketplace will take you directly to the integration setup flow.
 
 [![Open your Home Assistant instance and open this integration inside the Home Assistant Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=mvdwetering&repository=huesyncbox&category=integration)
 

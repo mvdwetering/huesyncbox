@@ -1,11 +1,14 @@
 {
   "domain": "huesyncbox",
-  "name": "Philips Hue Play Sync devices",
+  "name": "Philips Hue Play HDMI Sync box and Screen sync",
   "categories": ["media_entertainment"],
   "codeowners": [
     "@mvdwetering"
   ],
   "config_flow": true,
+  "connectivity": [
+    "network"
+  ],
   "dependencies": [],
   "documentation": "https://github.com/mvdwetering/huesyncbox",
   "integration_type": "device",
