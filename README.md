@@ -1,4 +1,4 @@
-# Philips Hue Play Sync devices
+# Philips Hue Play HDMI Sync box and Screen sync
 
 Minimum required Home Assistant version is: 2026.11.0
 
@@ -18,16 +18,16 @@ Minimum required Home Assistant version is: 2026.11.0
 
 ## About
 
-> Please set up the Philips Hue Play Sync device with the Hue App first and make sure it works before setting up this integration.
+> Please set up the Philips Hue Play HDMI Sync box or Screen sync with the Hue App first and make sure it works before setting up this integration.
 
-This integration allows you to control and automate your Philips Hue Play Sync devices from Home Assistant. Use it in automations, dashboards, and scripts to improve your entertainment experience.
+This integration allows you to control and automate your Philips Hue Play HDMI Sync box or Screen sync from Home Assistant. Use it in automations, dashboards, and scripts to improve your entertainment experience.
 
 ## Supported devices
 
 - Philips Hue Play HDMI sync box (the original one with 4 HDMI inputs)
 - Philips Hue Play HDMI sync box 8K
 - Philips Hue Play HDMI sync box 4K (single HDMI input)
-- Philips Hue Play Screen Sync
+- Philips Hue Play Screen sync
 
 > The TV Apps for Samsung and LG don't have an API and are therefore not supported
 
@@ -69,7 +69,7 @@ A few notes on behavior when changing entities. This behavior is just how the de
 
 ## Data updates
 
-This integration polls the Philips Hue Play Sync device every 3 seconds.
+This integration polls the Philips Hue Play HDMI Sync box or Screen sync every 3 seconds.
 
 ## Actions
 
@@ -77,13 +77,13 @@ The integration exposes two additional actions.
 
 ### Set bridge
 
-This action allows setting the bridge to be used by the Philips Hue Play Sync device. For example when you have 2 different bridges you want to sync to and need to switch.
+This action allows setting the bridge to be used by the Philips Hue Play HDMI Sync box or Screen sync. For example when you have 2 different bridges you want to sync to and need to switch.
 
-Note that changing the bridge by the sync device takes a while (about 15 seconds it seems). After the bridge has changed you might need to (re)select the `entertainment_area` if connectionstate is `invalidgroup` instead of `connected`.
+Note that changing the bridge by the Sync box or Screen sync takes a while (about 15 seconds it seems). After the bridge has changed you might need to (re)select the `entertainment_area` if connectionstate is `invalidgroup` instead of `connected`.
 
 | Parameter | Optional | Description |
 | --- | --- | --- |
-| device_id | No | Home Assistant device ID for the Philips Hue Play Sync device. |
+| device_id | No | Home Assistant device ID for the Philips Hue Play HDMI Sync box or Screen sync. |
 | bridge_id | No | ID of the bridge. A hexadecimal code of 16 characters. |
 | bridge_username | No | Username (a.k.a. application key) valid for the bridge. A long code of random characters. |
 | bridge_clientkey | No | Client key that belongs with the username. A hexadecimal code of 32 characters. |
@@ -102,11 +102,11 @@ data:
 
 ### Set sync state
 
-Set the state of multiple entities of the Philips Hue Play Sync device at once. Using this action makes sure everything is set in the correct order and is more efficient than using separate commands.
+Set the state of multiple entities of the Philips Hue Play HDMI Sync box or Screen sync at once. Using this action makes sure everything is set in the correct order and is more efficient than using separate commands.
 
 | Parameter | Optional | Description |
 | --- | --- | --- |
-| device_id | No | Home Assistant device ID for the Philips Hue Play Sync device. |
+| device_id | No | Home Assistant device ID for the Philips Hue Play HDMI Sync box or Screen sync. |
 | power | Yes | Turn the box on or off. |
 | sync | Yes | Set light sync state on or off. Setting this to on will also turn on the box. |
 | brightness | Yes | Brightness value to set. |
@@ -132,32 +132,18 @@ data:
 
 ## Installation
 
-> Please set up the Philips Hue Play Sync device with the Hue App first and make sure it works before setting up this integration.
+> Please set up the Philips Hue Play HDMI Sync box or Screen sync with the Hue App first and make sure it works before setting up this integration.
 
 <!-- ha-marketplace:exclude-start -->
 ### Downloading
 
-#### Home Assistant Community Store (HACS)
+#### Home Assistant Marketplace
 
-> HACS is a third-party downloader for Home Assistant to easily install and update custom integrations made by the community. See <https://hacs.xyz/> for more details.
+The Marketplace is built into Home Assistant 2026.11 and later. See the [Home Assistant Marketplace documentation](https://www.home-assistant.io/integrations/marketplace/) for more information.
 
-You can add this repository to HACS on your Home Assistant instance with the button below.
+To install this integration from the Marketplace press the button below or on your Home Assistant, go to `Settings > Marketplace`, search for **Philips Hue Play**, and select **Install**. The Marketplace will take you directly to the integration setup flow.
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=mvdwetering&repository=huesyncbox&category=integration)
-
-If the button does not work, or you don't want to use it, follow these steps to add the integration to HACS manually.
-
-<details>
-<summary>Manual HACS configuration steps</summary>
-
-- Go to your Home Assistant instance
-- Open the HACS page
-- Search for "Philips Hue Sync" in the HACS search bar
-- Click/tap on the integration to open the integration page
-- Press the Download button to download the integration
-- **Restart Home Assistant**
-
-</details>
+[![Open your Home Assistant instance and open this integration inside the Home Assistant Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=mvdwetering&repository=huesyncbox&category=integration)
 
 #### Manual download
 
@@ -171,9 +157,9 @@ If the button does not work, or you don't want to use it, follow these steps to 
 <!-- ha-marketplace:exclude-end -->
 ### Configuration
 
-The Philips Hue Play Sync device will be discovered automatically in most cases. If not, add it manually via `Settings > Devices and Services` in Home Assistant.
+The Philips Hue Play HDMI Sync box or Screen sync will be discovered automatically in most cases. If not, add it manually via `Settings > Devices and Services` in Home Assistant.
 
-For manual configuration, provide the following parameters (found in the Hue app's sync device settings):
+For manual configuration, provide the following parameters (found in the Hue app's settings on the Sync tab):
 
 **IP Address**
 : IP address of the device e.g. 192.168.1.123.
@@ -185,4 +171,4 @@ For manual configuration, provide the following parameters (found in the Hue app
 
 This integration follows standard integration removal. No extra steps are required.
 
-Go to "Settings > Devices & Services". Select Philips Hue Play Sync. Click the three dots ⋮ menu and then select Delete.
+Go to `Settings > Devices & Services`. Select `Philips Hue Play HDMI Sync box and Screen sync` integration. Then open the three dots ⋮ menu and then select `Delete`.

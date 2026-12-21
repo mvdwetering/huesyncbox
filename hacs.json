@@ -1,5 +1,5 @@
 {
-    "name": "Philips Hue Play Sync devices (Syncbox and Screensync)",
+    "name": "Philips Hue Play HDMI Sync box and Screen sync",
     "homeassistant": "2026.11.0",
     "render_readme": true,
     "zip_release": true,
