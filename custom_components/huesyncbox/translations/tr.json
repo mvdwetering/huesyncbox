@@ -1,0 +1,249 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Cihaz zaten yapılandırılmış",
+      "reauth_successful": "Philips Hue Play HDMI Sync Box başarıyla yeniden bağlandı",
+      "reconfigure_successful": "Philips Hue Play HDMI Sync Box başarıyla yeniden yapılandırıldı",
+      "connection_failed": "Kurulum başarısız"
+    },
+    "error": {
+      "cannot_connect": "Bağlanılamadı",
+      "invalid_auth": "Geçersiz kimlik doğrulama",
+      "unknown": "Beklenmeyen hata"
+    },
+    "step": {
+      "configure": {
+        "title": "Cihaz bilgilerini girin",
+        "description": "Ayrıntılar ana Hue Uygulamasında bulunabilir.\n\nEşitle (Sync) sekmesini seçin ve Philips Hue Play HDMI Syncbox'ın seçili olduğundan emin olun. Ardından üstteki … menüsüne dokunun, Cihaz'ı ve sonrasında IP adresi için NetworkInfo, tanımlayıcı için DeviceInfo bölümünü seçin.",
+        "data": {
+          "host": "IP adresi (ör. 192.168.1.123)",
+          "unique_id": "Tanımlayıcı (ör. C42996000000)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Entegrasyonu Yeniden Doğrula",
+        "description": "Philips Hue Play HDMI Sync Box'ın yeniden bağlanması gerekiyor"
+      },
+      "zeroconf_confirm": {
+        "title": "Cihaz bulundu",
+        "description": "Philips Hue Play HDMI Sync Box'ın bağlanması gerekiyor. Bağlama işlemini başlatmak için İleri'ye basın."
+      }
+    },
+    "progress": {
+      "wait_for_button": "Bağlamak için Philips Hue Play HDMI Sync Box üzerindeki düğmeye yeşil yanıp sönene kadar birkaç saniye basılı tutun."
+    }
+  },
+  "entity": {
+    "number": {
+      "brightness": {
+        "name": "Parlaklık"
+      }
+    },
+    "select": {
+      "hdmi_input": {
+        "name": "HDMI Girişi"
+      },
+      "entertainment_area": {
+        "name": "Eğlence alanı"
+      },
+      "intensity": {
+        "name": "Yoğunluk",
+        "state": {
+          "subtle": "Hafif",
+          "moderate": "Orta",
+          "high": "Yüksek",
+          "intense": "Yoğun"
+        }
+      },
+      "led_indicator_mode": {
+        "name": "LED göstergesi",
+        "state": {
+          "normal": "Normal",
+          "off": "Kapalı",
+          "dimmed": "Kısık"
+        }
+      },
+      "sync_mode": {
+        "name": "Eşitleme modu",
+        "state": {
+          "video": "Video",
+          "music": "Müzik",
+          "game": "Oyun"
+        }
+      }
+    },
+    "sensor": {
+      "bridge_unique_id": {
+        "name": "Köprü Kimliği"
+      },
+      "ip_address": {
+        "name": "IP adresi"
+      },
+      "bridge_connection_state": {
+        "name": "Köprü bağlantısı",
+        "state": {
+          "uninitialized": "Başlatılmadı",
+          "disconnected": "Bağlantı kesildi",
+          "connecting": "Bağlanıyor",
+          "unauthorized": "Yetkisiz",
+          "connected": "Bağlı",
+          "invalidgroup": "Geçersiz grup",
+          "streaming": "Yayın yapılıyor",
+          "busy": "Meşgul"
+        }
+      },
+      "hdmi1_status": {
+        "name": "HDMI1 durumu",
+        "state": {
+          "unplugged": "Takılı değil",
+          "plugged": "Takılı",
+          "linked": "Bağlı",
+          "unknown": "Bilinmiyor"
+        }
+      },
+      "hdmi2_status": {
+        "name": "HDMI2 durumu",
+        "state": {
+          "unplugged": "Takılı değil",
+          "plugged": "Takılı",
+          "linked": "Bağlı",
+          "unknown": "Bilinmiyor"
+        }
+      },
+      "hdmi3_status": {
+        "name": "HDMI3 durumu",
+        "state": {
+          "unplugged": "Takılı değil",
+          "plugged": "Takılı",
+          "linked": "Bağlı",
+          "unknown": "Bilinmiyor"
+        }
+      },
+      "hdmi4_status": {
+        "name": "HDMI4 durumu",
+        "state": {
+          "unplugged": "Takılı değil",
+          "plugged": "Takılı",
+          "linked": "Bağlı",
+          "unknown": "Bilinmiyor"
+        }
+      },
+      "wifi_strength": {
+        "name": "Wi-Fi kalitesi",
+        "state": {
+          "not_connected": "Bağlı değil",
+          "weak": "Zayıf",
+          "fair": "Orta",
+          "good": "İyi",
+          "excellent": "Mükemmel"
+        }
+      },
+      "content_info": {
+        "name": "İçerik bilgisi"
+      }
+    },
+    "switch": {
+      "power": {
+        "name": "Güç"
+      },
+      "light_sync": {
+        "name": "Işık Eşitleme"
+      },
+      "dolby_vision_compatibility": {
+        "name": "Dolby Vision uyumluluğu"
+      }
+    }
+  },
+  "selector": {
+    "modes": {
+      "options": {
+        "video": "Video",
+        "music": "Müzik",
+        "game": "Oyun"
+      }
+    },
+    "intensities": {
+      "options": {
+        "subtle": "Hafif",
+        "moderate": "Orta",
+        "high": "Yüksek",
+        "intense": "Yoğun"
+      }
+    },
+    "inputs": {
+      "options": {
+        "input1": "HDMI 1",
+        "input2": "HDMI 2",
+        "input3": "HDMI 3",
+        "input4": "HDMI 4"
+      }
+    }
+  },
+  "exceptions": {
+    "invalid_device_id": {
+      "message": "{device_id} cihaz kimliği geçerli değil."
+    }
+  },
+  "services": {
+    "set_bridge": {
+      "name": "Köprü ayarla",
+      "description": "Philips Hue Play HDMI Syncbox tarafından kullanılacak köprüyü ayarlar. Cihazda köprünün değiştirilmesinin biraz zaman aldığını (yaklaşık 15 saniye) unutmayın. Köprü değiştikten sonra bağlantı durumu `connected` yerine `invalidgroup` olursa `entertainment_area` seçimini yapmanız gerekebilir.",
+      "fields": {
+        "device_id": {
+          "name": "Syncbox cihaz kimliği",
+          "description": "Philips Hue Play HDMI Syncbox'ın Home Assistant cihaz kimliği."
+        },
+        "bridge_id": {
+          "name": "Köprü Kimliği",
+          "description": "Köprü kimliği. 16 karakterlik onaltılık bir kod."
+        },
+        "bridge_username": {
+          "name": "Kullanıcı adı",
+          "description": "Köprü için geçerli kullanıcı adı (uygulama anahtarı). Rastgele karakterlerden oluşan uzun bir kod."
+        },
+        "bridge_clientkey": {
+          "name": "İstemci anahtarı",
+          "description": "Kullanıcı adına ait istemci anahtarı. 32 karakterlik onaltılık bir kod."
+        }
+      }
+    },
+    "set_sync_state": {
+      "name": "Işık eşitleme durumunu ayarla",
+      "description": "Philips Hue Play HDMI Syncbox'ın tüm ışık eşitleme durumunu tek çağrıda kontrol eder.",
+      "fields": {
+        "device_id": {
+          "name": "Syncbox cihaz kimliği",
+          "description": "Philips Hue Play HDMI Syncbox'ın Home Assistant cihaz kimliği."
+        },
+        "power": {
+          "name": "Güç",
+          "description": "Cihazı açar veya kapatır."
+        },
+        "sync": {
+          "name": "Işık eşitleme",
+          "description": "Işık eşitleme durumunu açar veya kapatır. Açık olarak ayarlamak cihazı da açar."
+        },
+        "brightness": {
+          "name": "Parlaklık",
+          "description": "Ayarlanacak parlaklık değeri."
+        },
+        "mode": {
+          "name": "Mod",
+          "description": "Ayarlanacak mod. Modu ayarlamak cihazı da açar ve ışık eşitlemeyi başlatır."
+        },
+        "intensity": {
+          "name": "Yoğunluk",
+          "description": "Ayarlanacak yoğunluk."
+        },
+        "input": {
+          "name": "Giriş",
+          "description": "Seçilecek giriş."
+        },
+        "entertainment_area": {
+          "name": "Eğlence alanı",
+          "description": "Seçilecek eğlence alanı. Ad _birebir_ eşleşmelidir"
+        }
+      }
+    }
+  }
+}
